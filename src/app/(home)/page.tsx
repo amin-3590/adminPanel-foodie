@@ -1,5 +1,9 @@
+import Charts from "@/components/Charts";
+import { getFetch } from "@/utils/Fetch";
 
-export default async function Chart() {
+export default async function Home() {
+  const chart = await getFetch('/transactions/chart')
+
   return (
     <>
       <div
@@ -7,7 +11,7 @@ export default async function Chart() {
         <h4 className="fw-bold">داشبورد</h4>
       </div>
 
-      <div id="chart"></div>
+      <Charts chart={chart} />
     </>
   );
 }

@@ -1,13 +1,20 @@
+'use client'
+
+import Link from "next/link";
+import { usePathname } from "next/navigation";
+
 export default function SideBar() {
+    const pathName = usePathname()
+
     return (
         <nav id="sidebarMenu" className="col-md-3 col-lg-2 d-md-block bg-light sidebar collapse">
             <div className="position-sticky pt-3">
                 <ul className="nav flex-column">
                     <li className="nav-item">
-                        <a className="nav-link active" aria-current="page" href="index.html">
+                        <Link className={pathName === '/' ? "nav-link active" : "nav-link"} aria-current="page" href="/">
                             <i className="bi bi-grid me-2"></i>
                             داشبورد
-                        </a>
+                        </Link>
                     </li>
                     <li className="nav-item">
                         <a className="nav-link" href="#">
