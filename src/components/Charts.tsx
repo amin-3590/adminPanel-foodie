@@ -153,6 +153,11 @@ export default function Charts({ chart }: { chart: ChartsType }) {
         series.appear(1000);
         chart.appear(1000, 100);
 
+        // 🟢 خیلی مهم: موقع unmount شدن Root رو پاک کنیم
+        return () => {
+            root.dispose();
+        }
+
     }, [])
 
     return (
