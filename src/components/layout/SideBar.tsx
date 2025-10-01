@@ -17,16 +17,16 @@ export default function SideBar() {
                         </Link>
                     </li>
                     <li className="nav-item">
-                        <Link className={pathName === '/users' ? "nav-link active" : "nav-link"} href="/users">
+                        <Link className={pathName.includes('/users') ? "nav-link active" : "nav-link"} href="/users">
                             <i className="bi bi-people me-2"></i>
                             کاربران
                         </Link>
                     </li>
                     <li className="nav-item">
-                        <a className="nav-link" href="./products.html">
+                        <Link className={pathName.includes('/products') ? "nav-link active" : "nav-link"} href="/products">
                             <i className="bi bi-box-seam me-2"></i>
                             محصولات
-                        </a>
+                        </Link>
                     </li>
                     <li className="nav-item">
                         <a className="nav-link" href="#">

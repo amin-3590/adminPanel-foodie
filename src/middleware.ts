@@ -13,5 +13,6 @@ export const config = {
     matcher: [
         '/',
         '/users/:path*',
+        '/products/:path*',
     ],
 }

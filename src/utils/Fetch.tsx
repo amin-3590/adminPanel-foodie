@@ -11,10 +11,9 @@ async function getFetch(url: string) {
         }
     })
 
-    if (res.ok) {
-        const data = await res.json()
-        return data.data
-    }
+    const data = await res.json()
+    return data.data
+
 }
 
 

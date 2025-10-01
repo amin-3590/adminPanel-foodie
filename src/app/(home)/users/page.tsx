@@ -1,5 +1,7 @@
+import Loading from "@/components/Loading";
 import Table from "@/components/users/Table";
 import Link from "next/link";
+import { Suspense } from "react";
 
 
 export default async function UsersPage({ searchParams }: { searchParams: Promise<{ [key: string]: string | string[] | undefined }> }) {
@@ -21,7 +23,9 @@ export default async function UsersPage({ searchParams }: { searchParams: Promis
             </div>
 
 
-            <Table param={param.toString()} />
+            <Suspense fallback={<Loading />}>
+                <Table param={param.toString()} />
+            </Suspense>
         </>
     );
 }
