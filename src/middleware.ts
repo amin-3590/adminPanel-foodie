@@ -14,5 +14,9 @@ export const config = {
         '/',
         '/users/:path*',
         '/products/:path*',
+        '/categories/:path*',
+        '/orders/:path*',
+        '/transactions/:path*',
+        '/coupons/:path*',
     ],
 }

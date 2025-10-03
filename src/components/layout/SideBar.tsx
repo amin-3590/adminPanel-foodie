@@ -47,7 +47,7 @@ export default function SideBar() {
                         </Link>
                     </li>
                     <li className="nav-item">
-                        <Link className="nav-link" href="#">
+                        <Link className={pathName.includes('/coupons') ? "nav-link active" : "nav-link"} href="/coupons">
                             <i className="bi bi-percent me-2"></i>
                             تخفیف ها
                         </Link>
