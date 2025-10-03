@@ -35,7 +35,7 @@ export default function SideBar() {
                         </Link>
                     </li>
                     <li className="nav-item">
-                        <a className="nav-link" href="#">
+                        <a className={pathName.includes('/orders') ? "nav-link active" : "nav-link"} href="/orders">
                             <i className="bi bi-basket me-2"></i>
                             سفارشات
                         </a>
