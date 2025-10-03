@@ -43,7 +43,7 @@ export default async function Table({ param }: { param: string }) {
                                 <td>{order.id}</td>
                                 <td>{order.status}</td>
                                 <td  className={order.payment_status === 'موفق' ? 'text-success' : 'text-danger'}>{order.payment_status}</td>
-                                <td className="text-warning">{numberFormat(order.paying_amount)} تومان</td>
+                                <td className="text-info">{numberFormat(order.paying_amount)} تومان</td>
                                 <td>{order.created_at}</td>
                                 <td>
                                     <button type="button" data-bs-target={`#modal-${order.id}`} className="btn btn-sm btn-dark" data-bs-toggle="modal">

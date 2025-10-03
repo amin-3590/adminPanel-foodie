@@ -35,22 +35,22 @@ export default function SideBar() {
                         </Link>
                     </li>
                     <li className="nav-item">
-                        <a className={pathName.includes('/orders') ? "nav-link active" : "nav-link"} href="/orders">
+                        <Link className={pathName.includes('/orders') ? "nav-link active" : "nav-link"} href="/orders">
                             <i className="bi bi-basket me-2"></i>
                             سفارشات
-                        </a>
+                        </Link>
                     </li>
                     <li className="nav-item">
-                        <a className="nav-link" href="#">
+                        <Link className={pathName.includes('/transactions') ? "nav-link active" : "nav-link"} href="/transactions">
                             <i className="bi bi-currency-dollar me-2"></i>
                             تراکنش ها
-                        </a>
+                        </Link>
                     </li>
                     <li className="nav-item">
-                        <a className="nav-link" href="#">
+                        <Link className="nav-link" href="#">
                             <i className="bi bi-percent me-2"></i>
                             تخفیف ها
-                        </a>
+                        </Link>
                     </li>
                 </ul>
             </div>
